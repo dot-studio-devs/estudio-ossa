@@ -1,0 +1,344 @@
+---
+import {
+  ArrowUpRight,
+  ArrowRight,
+  Beaker,
+  BookOpenText,
+  CheckCircle2,
+  Dna,
+  Flag,
+  FlaskRound,
+  Landmark,
+  Mail,
+  Menu,
+  Microscope,
+  Pickaxe,
+  ScanSearch,
+  ScrollText,
+  ShieldCheck,
+  X,
+} from "lucide-astro";
+import "../styles/globals.css";
+
+const methodology = [
+  {
+    icon: ScanSearch,
+    title: "Investigación Preliminar",
+    text: "Recopilación de fuentes históricas, archivos y entrevistas con familiares para construir hipótesis de búsqueda.",
+  },
+  {
+    icon: Pickaxe,
+    title: "Arqueología Forense",
+    text: "Excavación técnica y científica en cementerios, pozos y descampados con protocolos de cadena de custodia.",
+  },
+  {
+    icon: Microscope,
+    title: "Análisis de Laboratorio",
+    text: "Identificación integral mediante osteología y genética para restituir identidades con respaldo científico.",
+  },
+];
+
+const impacts = [
+  {
+    icon: Flag,
+    title: "Proyecto Plan Humanitario",
+    text: "Campaña de identificación de soldados argentinos caídos en Malvinas junto a actores internacionales.",
+  },
+  {
+    icon: ScrollText,
+    title: "Restituciones Históricas",
+    text: "Procesos emblemáticos de identificación, incluyendo la localización e identificación de restos del Che Guevara.",
+  },
+  {
+    icon: Landmark,
+    title: "Alcance Internacional",
+    text: "Trabajo científico aplicado en más de 30 países, desde Vietnam hasta México y Bosnia.",
+  },
+];
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/png" href="/ossa-logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="generator" content={Astro.generator} />
+    <meta
+      name="description"
+      content="ESTUDIO OSSA presenta una landing inspirada en la metodología y el impacto del Equipo Argentino de Antropología Forense."
+    />
+    <title>ESTUDIO OSSA | Identificación Forense</title>
+  </head>
+  <body class="overflow-x-clip bg-stone-100 text-stone-900 selection:bg-orange-600 selection:text-orange-50">
+    <header class="sticky top-0 z-50 border-b border-stone-300 bg-stone-100/95 backdrop-blur">
+      <nav class="mx-auto flex min-h-14 w-full max-w-7xl min-w-0 items-center justify-between gap-3 px-4 py-3 md:min-h-0 md:px-8 md:py-4">
+        <a href="#inicio" class="inline-flex shrink-0 items-center">
+          <img src="/ossa-logo.png" alt="Logo OSSA" class="h-11 w-11 object-cover md:h-14 md:w-14" />
+        </a>
+        <ul class="hidden min-w-0 items-center gap-6 text-sm font-semibold md:flex lg:gap-7">
+          <li><a class="nav-link" href="#mision">Misión</a></li>
+          <li><a class="nav-link" href="#metodologia">Metodología</a></li>
+          <li><a class="nav-link" href="#casos">Casos de Éxito</a></li>
+          <li><a class="nav-link" href="#blog">Blog</a></li>
+          <li><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+        <details class="nav-drawer relative shrink-0 md:hidden">
+          <summary class="nav-drawer-summary" aria-label="Abrir menú">
+            <span class="nav-drawer-icon-open"><Menu class="size-5" stroke-width="2.25" /></span>
+            <span class="nav-drawer-icon-close"><X class="size-5" stroke-width="2.25" /></span>
+          </summary>
+          <div class="nav-drawer-panel">
+            <ul class="nav-drawer-list">
+              <li><a class="nav-drawer-link" href="#mision">Misión</a></li>
+              <li><a class="nav-drawer-link" href="#metodologia">Metodología</a></li>
+              <li><a class="nav-drawer-link" href="#casos">Casos de Éxito</a></li>
+              <li><a class="nav-drawer-link" href="#blog">Blog</a></li>
+              <li><a class="nav-drawer-link" href="#contacto">Contacto</a></li>
+            </ul>
+          </div>
+        </details>
+      </nav>
+    </header>
+
+    <main id="inicio" class="mx-auto w-full max-w-7xl px-4 py-10 md:px-8 md:py-20">
+      <section class="grid min-w-0 gap-12 border-b border-stone-300 pb-14 md:grid-cols-[1.15fr_0.85fr] md:items-end md:pb-20">
+        <div class="animate-rise min-w-0">
+          <p class="mb-5 inline-flex max-w-full items-center gap-2 border border-orange-300 bg-orange-100/60 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.12em] text-orange-900">
+            <ShieldCheck class="size-3.5" />
+            Rigor Científico + Impacto Humano
+          </p>
+          <h1 class="max-w-3xl wrap-break-word text-balance text-[2.2rem] font-black leading-tight md:text-6xl">
+            OSSA
+            <span class="mt-1 block wrap-break-word text-xl font-bold tracking-tight text-stone-700 md:text-4xl">
+              Antropología forense con comunicación institucional clara
+            </span>
+          </h1>
+          <p class="mt-6 max-w-2xl wrap-break-word text-base/8 text-stone-700 md:text-lg/8">
+            Propuesta de landing para marketing digital basada en datos verificables del
+            <strong> Equipo Argentino de Antropología Forense (EAAF)</strong>, con tono técnico y enfoque documental.
+          </p>
+          <div class="mt-10 flex flex-wrap gap-3">
+            <a href="#metodologia" class="inline-flex w-full items-center justify-center gap-2 bg-orange-600 px-5 py-3 text-sm font-bold text-white transition hover:-translate-y-0.5 hover:bg-orange-700 sm:w-auto">
+              Ver metodología
+              <ArrowUpRight class="size-4" />
+            </a>
+            <a href="#casos" class="inline-flex w-full items-center justify-center gap-2 border border-stone-400 bg-stone-100 px-5 py-3 text-sm font-bold transition hover:-translate-y-0.5 hover:border-orange-300 hover:text-orange-700 sm:w-auto">
+              Casos de impacto
+            </a>
+          </div>
+        </div>
+        <div class="animate-rise-delayed min-w-0 border-l-4 border-orange-500 pl-4 md:pl-6">
+          <p class="text-xs font-semibold uppercase tracking-[0.14em] text-stone-500">Prueba social</p>
+          <blockquote class="mt-4 wrap-break-word text-lg font-semibold leading-relaxed text-stone-900 md:text-xl">
+            “El trabajo del EAAF es una referencia internacional en investigación forense con enfoque humanitario”.
+          </blockquote>
+          <p class="mt-5 text-sm font-semibold text-stone-600">ONU / CICR</p>
+        </div>
+      </section>
+
+      <section id="mision" class="scroll-mt-24 pt-20 md:pt-28">
+        <div class="grid gap-10 md:grid-cols-[0.9fr_1.1fr] md:items-start">
+          <div class="border-t-4 border-orange-500 pt-5">
+            <div class="mb-6 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-orange-700">
+            <Beaker class="size-4" />
+            ¿Qué es el EAAF?
+            </div>
+            <h2 class="text-2xl font-black md:text-4xl">Institución científica sin fines de lucro</h2>
+          </div>
+          <div>
+          <p class="text-base/8 text-stone-700 md:text-lg/8">
+            El Equipo Argentino de Antropología Forense (EAAF) es una institución científica, no gubernamental y sin
+            fines de lucro. Aplica metodologías de la antropología, la arqueología y la genética para la recuperación e
+            identificación de restos de personas desaparecidas.
+          </p>
+          <p class="mt-6 inline-flex max-w-full items-center gap-2 border border-orange-300 bg-orange-100/60 px-3 py-1.5 text-[11px] font-semibold uppercase tracking-[0.08em] text-orange-800">
+            <CheckCircle2 class="size-3.5" />
+            Fundado en 1984 a pedido de Abuelas de Plaza de Mayo y la CONADEP.
+          </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="metodologia" class="scroll-mt-24 pt-20 md:pt-28">
+        <div class="mb-10 flex items-center gap-2">
+          <FlaskRound class="size-5 text-orange-700" />
+          <h2 class="text-2xl font-black md:text-4xl">Las Tres Etapas del Proceso</h2>
+        </div>
+        <div class="grid gap-6 md:grid-cols-3">
+          {methodology.map((item) => (
+            <article class="card">
+              <item.icon class="size-7 text-orange-700" />
+              <h3 class="mt-5 text-xl font-black">{item.title}</h3>
+              <p class="mt-3 text-sm leading-7 text-stone-700">{item.text}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section id="casos" class="scroll-mt-24 pt-20 md:pt-28">
+        <div class="mb-10 flex items-center gap-2">
+          <Dna class="size-5 text-orange-700" />
+          <h2 class="text-2xl font-black md:text-4xl">Casos de Éxito e Impacto</h2>
+        </div>
+        <div class="grid gap-6 md:grid-cols-3">
+          {impacts.map((item) => (
+            <article class="card">
+              <item.icon class="size-7 text-orange-700" />
+              <h3 class="mt-5 text-xl font-black">{item.title}</h3>
+              <p class="mt-3 text-sm leading-7 text-stone-700">{item.text}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section id="blog" class="scroll-mt-24 pt-20 md:pt-28">
+        <div class="border-y border-orange-300 bg-orange-600 px-5 py-11 text-orange-50 md:px-12">
+          <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-orange-100/90">
+            <BookOpenText class="size-4" />
+            Bitácora OSSA
+          </div>
+          <h2 class="mt-4 text-2xl font-black md:text-4xl">Próximamente: Diario de Tierra</h2>
+          <p class="mt-5 max-w-3xl text-sm leading-7 text-orange-50/90 md:text-base">
+            Espacio dedicado a la divulgación científica y crónicas de restitución. Un vistazo a los procesos que
+            ocurren detrás de cada identificación. Disponible próximamente.
+          </p>
+          <p class="mt-5 text-xs font-semibold uppercase tracking-[0.12em] text-orange-100/90">
+            Estrategia de inbound marketing para educar y construir confianza.
+          </p>
+        </div>
+      </section>
+
+      <section id="contacto" class="scroll-mt-24 pb-6 pt-20 md:pt-28">
+        <div class="grid gap-8 border-t-4 border-orange-500 bg-stone-200/50 p-6 md:grid-cols-[1fr_auto] md:items-end md:p-11">
+          <div>
+          <h2 class="text-2xl font-black md:text-4xl">Contacto</h2>
+          <p class="mt-5 max-w-3xl text-sm leading-7 text-stone-700 md:text-base">
+            ¿Querés iniciar una campaña de comunicación institucional para OSSA?
+            Escribinos y diseñamos una estrategia de posicionamiento científico con impacto social.
+          </p>
+          </div>
+          <a href="mailto:ossaconsultas@gmail.com" class="inline-flex w-full items-center justify-center gap-2 bg-orange-600 px-4 py-3 text-sm font-bold text-white transition hover:-translate-y-0.5 hover:bg-orange-700 sm:w-auto">
+            <Mail class="size-4" />
+            <span class="break-all">ossaconsultas@gmail.com</span>
+            <ArrowRight class="size-4" />
+          </a>
+        </div>
+      </section>
+    </main>
+    <script is:inline>
+      document.querySelectorAll("header details.nav-drawer a[href^='#']").forEach((a) => {
+        a.addEventListener("click", () => {
+          const d = a.closest("details");
+          if (d) d.removeAttribute("open");
+        });
+      });
+    </script>
+  </body>
+</html>
+
+<style>
+  .nav-link {
+    position: relative;
+    display: inline-block;
+    color: rgb(68 64 60);
+  }
+  .nav-link::after {
+    content: "";
+    position: absolute;
+    bottom: -0.2rem;
+    left: 0;
+    height: 2px;
+    width: 100%;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 180ms ease;
+    background: currentColor;
+  }
+  .nav-link:hover::after {
+    transform: scaleX(1);
+  }
+  .nav-drawer-summary {
+    display: flex;
+    height: 2.5rem;
+    width: 2.5rem;
+    list-style: none;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgb(168 162 158);
+    background: rgb(245 245 244);
+    color: rgb(28 25 23);
+    cursor: pointer;
+  }
+  .nav-drawer-summary::-webkit-details-marker {
+    display: none;
+  }
+  .nav-drawer-icon-close {
+    display: none;
+  }
+  .nav-drawer[open] .nav-drawer-icon-open {
+    display: none;
+  }
+  .nav-drawer[open] .nav-drawer-icon-close {
+    display: block;
+  }
+  .nav-drawer-panel {
+    position: absolute;
+    right: 0;
+    top: calc(100% + 0.5rem);
+    z-index: 60;
+    width: min(18rem, calc(100vw - 2rem));
+    border: 1px solid rgb(168 162 158);
+    background: rgb(245 245 244);
+    box-shadow: 0 18px 40px -24px rgb(0 0 0 / 0.45);
+  }
+  .nav-drawer-list {
+    margin: 0;
+    padding: 0.35rem 0;
+    list-style: none;
+  }
+  .nav-drawer-link {
+    display: block;
+    padding: 0.75rem 1rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: rgb(28 25 23);
+  }
+  .nav-drawer-link:hover {
+    background: rgb(231 229 228);
+    color: rgb(194 65 12);
+  }
+  .card {
+    border: 1px solid rgb(214 211 209);
+    background: rgb(245 245 244);
+    padding: 1.2rem;
+    transition: transform 240ms ease, border-color 240ms ease, box-shadow 240ms ease;
+  }
+  @media (min-width: 768px) {
+    .card {
+      padding: 1.6rem;
+    }
+  }
+  .card:hover {
+    transform: translateY(-4px);
+    border-color: rgb(253 186 116);
+    box-shadow: 0 16px 36px -28px rgb(234 88 12 / 0.7);
+  }
+  .animate-rise {
+    animation: rise 620ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+  .animate-rise-delayed {
+    animation: rise 760ms cubic-bezier(0.16, 1, 0.3, 1) both;
+    animation-delay: 140ms;
+  }
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+</style>
